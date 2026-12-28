@@ -1,0 +1,44 @@
+﻿== CorrectorPro
+  OK     fenetre d'installation : CorrectorPro Setup
+  OK     installation terminee
+  duree : 37 s
+  OK     Parametres > Applications : CorrectorPro 1.0.2, Blackbird Software, 462 Mo
+  OK     raccourci dans le menu Demarrer
+  OK     lancee par l'installateur
+  OK     moteur charge
+  23:16:09.670 moteur : niveau 3, nouveau moteur et son secours, niveau 3 anglais, statistiques de contexte, moteur en code machine
+  memoire : 90 Mo
+  OK     fenetre des reglages
+  OK     demarrage avec Windows active, vers le bon fichier
+  OK     mise a jour refusee pendant que l'application tourne
+  OK     mise a jour : anciens fichiers remplaces
+  OK     reglages gardes
+  OK     desinstallation : dossier efface
+  OK     fiche, raccourci et demarrage automatique retires
+  OK     reglages gardes par defaut
+  OK     plus rien ne tourne
+== CorrectorPro Dev
+  OK     fenetre d'installation : CorrectorPro Dev Setup
+  OK     installation terminee
+  duree : 37 s
+  OK     Parametres > Applications : CorrectorPro Dev 1.0.2, Blackbird Software, 467 Mo
+  OK     raccourci dans le menu Demarrer
+  OK     lancee par l'installateur
+  OK     ecran d'accord au premier lancement
+  OK     moteur charge
+  23:17:33.877 moteur : niveau 3, nouveau moteur et son secours, niveau 3 anglais, statistiques de contexte, moteur en code machine
+  memoire : 112 Mo
+  OK     fenetre des reglages
+  OK     demarrage avec Windows active, vers le bon fichier
+  OK     mise a jour refusee pendant que l'application tourne
+  OK     mise a jour : anciens fichiers remplaces
+  OK     reglages gardes
+  OK     desinstallation : dossier efface
+  OK     fiche, raccourci et demarrage automatique retires
+  OK     reglages gardes par defaut
+  OK     plus rien ne tourne
+== Antivirus de Windows
+  Signature update finished.
+  CorrectorPro-1.0.2-installation.exe : code 0, Scanning D:\a\correctorpro-download\correctorpro-download\fichiers\CorrectorPro-1.0.2-installation.exe found no threats.
+  CorrectorPro-Dev-1.0.2-installation.exe : code 0, Scanning D:\a\correctorpro-download\correctorpro-download\fichiers\CorrectorPro-Dev-1.0.2-installation.exe found no threats.
+== 0 echec(s)
