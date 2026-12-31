@@ -12,4 +12,4 @@ Overview, help and privacy policy: **[correctorpro.com/en](https://correctorpro.
 
 Download: [latest version](../../releases/latest).
 
-© Blackbird Software. Tous droits réservés. All rights reserved.
+© Blackbird Works. Tous droits réservés. All rights reserved.
